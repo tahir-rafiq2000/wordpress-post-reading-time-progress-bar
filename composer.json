@@ -1,0 +1,18 @@
+{
+    "name": "code-artisan/wordpress-post-reading-time-progress-bar",
+    "description": "A simple utility that adds a '5 min read' badge and a progress bar at the top of posts.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Code Artisan",
+            "email": "dev@artisan-code.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "ReadingTimeProgress\\": "includes/"
+        }
+    },
+    "require": {}
+}

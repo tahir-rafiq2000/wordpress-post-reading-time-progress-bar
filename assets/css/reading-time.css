@@ -1,0 +1,64 @@
+/* Post Reading Time & Progress Bar Styles */
+
+:root {
+    --rtpb-primary: #3b82f6;
+    --rtpb-bg: #f3f4f6;
+    --rtpb-text: #4b5563;
+    --rtpb-height: 4px;
+}
+
+/* Badge Styling */
+.rtpb-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: var(--rtpb-bg);
+    color: var(--rtpb-text);
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.rtpb-badge:hover {
+    background: #e5e7eb;
+    transform: translateY(-1px);
+}
+
+.rtpb-badge svg {
+    opacity: 0.7;
+}
+
+/* Progress Bar Container */
+#rtpb-progress-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--rtpb-height);
+    background: transparent;
+    z-index: 9999;
+}
+
+/* The actual bar */
+#rtpb-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #3b82f6 0%, #2dd4bf 100%);
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+    transition: width 0.1s ease-out;
+}
+
+/* Sticky Header compatibility - adjust if needed */
+.admin-bar #rtpb-progress-container {
+    top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+    .admin-bar #rtpb-progress-container {
+        top: 46px;
+    }
+}
